@@ -63,12 +63,3 @@ The project work has been divided among seven members across three major compone
 | Credit Scoring | `loan_applications_train.csv`, `loan_applications_test.csv` |
 | UPI Fraud Detection and AML | `upi_transactions.csv.gz` |
 | Complaint Classification | `complaints_train.csv`, `complaints_test.csv` |
-
-## Project Deliverables
-- Three Jupyter notebooks covering all project components.
-- Model evaluation and comparison.
-- Required prediction submission files.
-- Credit scoring API and tests.
-- Model card.
-- Two-page CRO memo.
-- Final project presentation.
